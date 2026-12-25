@@ -1,10 +1,7 @@
-# dnorio/gpty
+# dnorio/gpty — archived
 
-Fork de rastreio de **[jerlendds/gpty](https://github.com/jerlendds/gpty)** — leia **[UPSTREAM.md](UPSTREAM.md)**.
+**Product development moved to [dnorio/gpt-cli](https://github.com/dnorio/gpt-cli)** (native Rust engine: `gpt-core`, `gpt-pow`, `gpt` binary).
 
-Distribuição para usuários:
+This fork of [jerlendds/gpty](https://github.com/jerlendds/gpty) remains for upstream tracking only. See [UPSTREAM.md](UPSTREAM.md). Do **not** use it as the ChatGPT terminal stack for new work.
 
-1. **gpty** — wheels em releases **jerlendds/gpty** (`install.sh` upstream).
-2. **gpt-cli** — binário Rust + payload Python em releases **dnorio/gpt-cli**.
-
-Não é um rewrite Rust do cliente; o motor continua Python + extensão Rust (PoW) como upstream. Fork recebe merge automático de `upstream/main`; divergência mínima.
+PoW logic is vendored into gpt-cli under MIT terms from upstream.
